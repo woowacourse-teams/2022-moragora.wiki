@@ -1,1 +1,2 @@
 - [2022.06.28](https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.28)
+- [2022.06.29](https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.29-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%84%A4%EA%B3%84)
