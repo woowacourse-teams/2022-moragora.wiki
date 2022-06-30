@@ -8,14 +8,17 @@
 </ul>
 
 <h1> 🛼 Agile Process</h1>
-<detail>
+<h2>🏃‍ Sprint 1 2022.06.28 - 2022.07.08</h2>
+<details>
     <summary>
-        🏃‍ Scrum ️
+        👨‍👨‍👧‍👦 Meeting
     </summary>
-    <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.28">20220628 회의</a></li>
-    <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.29">20220629 회의</a></li>
-    <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.30">20220630 회의</a></li>
-</detail>
+    <ul>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.28">20220628 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.29">20220629 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.30">20220630 회의</a></li>
+    </ul>
+</details>
 
 <h1> 📚 Ground Rule</h1>
 <ul>
