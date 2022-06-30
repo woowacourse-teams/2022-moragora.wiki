@@ -1,2 +1,26 @@
-### 회의록
-* [Sprint 1](https://github.com/woowacourse-teams/2022-moragora/wiki/Sprint-1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+<h1><a href="https://github.com/woowacourse-teams/2022-moragora/wiki">Home</a></h1>
+<h1> 🗓 Planning </h1>
+<ul>
+    <li><a href="">🛠 Skill Spec</a></li>
+    <li><a href="">🗒 Feature List</a></li>
+    <li><a href="">🎬 Demo</a></li>
+    <li><a href="">🏞 Prototype</a></li>
+</ul>
+
+<h1> 🛼 Agile Process</h1>
+<detail>
+    <summary>
+        🏃‍ Scrum ️
+    </summary>
+    <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.28">20220628 회의</a></li>
+    <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.29">20220629 회의</a></li>
+    <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.30">20220630 회의</a></li>
+</detail>
+
+<h1> 📚 Ground Rule</h1>
+<ul>
+    <li><a href="">Team Rule</a></li>
+    <li><a href="">Github Rule</a></li>
+    <li><a href="">Commit Convention</a></li>
+    <li><a href="">Coding Convention</a></li>
+</ul>
