@@ -1,6 +1,7 @@
 # Convention
 ## 공통
 - 파라미터 및 변수에 final을 붙인다.
+    - Annotation과 함께 사용 시 Annotation 다음에 붙인다.
 - 메서드 순서는 다음과 같다. 
 ```java
 public class ClassName {
