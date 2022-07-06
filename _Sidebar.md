@@ -29,5 +29,5 @@
     <li><a href="">Team Rule</a></li>
     <li><a href="">Github Rule</a></li>
     <li><a href="">Commit Convention</a></li>
-    <li><a href="">Coding Convention</a></li>
+    <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/%5BBE%5D-Code-Convention">Coding Convention</a></li>
 </ul>
