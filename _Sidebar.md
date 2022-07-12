@@ -17,15 +17,15 @@
         👨‍👨‍👧‍👦 Meeting
     </summary>
     <ul>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.28">20220628(Tue) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.29">20220629(Wed) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.30">20220630(Thu) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.01">20220701(Fri) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/20220704">20220704(Mon) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.05">20220705(Tue) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.06">20220706(Wed) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.07">20220707(Thr) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.12">20220712(Tue) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.28">2022.06.28 (Tue) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.29">2022.06.29 (Wed) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.06.30">2022.06.30 (Thu) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.01">2022.07.01 (Fri) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.04">2022.07.04 (Mon) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.05">2022.07.05 (Tue) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.06">2022.07.06 (Wed) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.07">2022.07.07 (Thu) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.12">2022.07.12 (Tue) 회의</a></li>
     </ul>
 </details>
 
