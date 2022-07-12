@@ -1,4 +1,7 @@
 <h1><a href="https://github.com/woowacourse-teams/2022-moragora/wiki">Home</a></h1>
+<ul>
+    <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/Our-Team">👪 Our Team</a></li>
+</ul>
 <h1> 🗓 Planning </h1>
 <ul>
     <li><a href="">🛠 Skill Spec</a></li>
