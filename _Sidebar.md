@@ -27,7 +27,7 @@
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.07">2022.07.07 (Thu) 회의</a></li>
     </ul>
 </details>
-<h2>🏃‍ Sprint 1 2022.07.11 - 2022.07.22</h2>
+<h2>🏃‍ Sprint 2 2022.07.11 - 2022.07.22</h2>
 <details>
     <summary>
         👨‍👨‍👧‍👦 Meeting
