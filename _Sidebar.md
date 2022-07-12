@@ -43,3 +43,8 @@
     <li><a href="">Commit Convention</a></li>
     <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/%5BBE%5D-Code-Convention">Coding Convention</a></li>
 </ul>
+<h1>🪛 Teck Diary</h1>
+<ul>
+    <li><a href="">item 1</a></li>
+    <li><a href="">item 2</a></li>
+</ul>
