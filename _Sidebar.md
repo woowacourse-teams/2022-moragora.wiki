@@ -26,6 +26,12 @@
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.06">2022.07.06 (Wed) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.07">2022.07.07 (Thu) 회의</a></li>
     </ul>
+    <summary>
+        📝  Tech Diary
+    </summary>
+    <ul>
+        <li><a href=""></a></li>
+    </ul>
 </details>
 <h2>🏃‍ Sprint 2 2022.07.11 - 2022.07.22</h2>
 <details>
@@ -35,6 +41,12 @@
     <ul>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.12">2022.07.12 (Tue) 회의</a></li>
     </ul>
+    <summary>
+        📝  Tech Diary
+    </summary>
+    <ul>
+        <li><a href=""></a></li>
+    </ul>
 </details>
 <h1> 📚 Ground Rule</h1>
 <ul>
@@ -42,10 +54,4 @@
     <li><a href="">Github Rule</a></li>
     <li><a href="">Commit Convention</a></li>
     <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/%5BBE%5D-Code-Convention">Coding Convention</a></li>
-</ul>
-<h1>🪛 Tech Diary</h1>
-<ul>
-    <li><a href="">item 1</a></li>
-    <li><a href="">item 2</a></li>
-    <li><a href="">item 3</a></li>
 </ul>
