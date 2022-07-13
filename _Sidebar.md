@@ -33,6 +33,7 @@
     </summary>
     <ul>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/%EA%B5%AC%ED%98%84%EC%9D%BC%EC%A7%80---2022.07.04-(%EC%9B%94)">2022.07.04 (Mon) 구현일지</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/%EA%B5%AC%ED%98%84%EC%9D%BC%EC%A7%80-2022.07.05-(%ED%99%94)">2022.07.05 (Tue) 구현일지</a></li>
     </ul>
 </details>
 <h2>🏃‍ Sprint 2 2022.07.11 - 2022.07.22</h2>
