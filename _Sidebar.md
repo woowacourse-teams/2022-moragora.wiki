@@ -26,13 +26,15 @@
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.06">2022.07.06 (Wed) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.07">2022.07.07 (Thu) 회의</a></li>
     </ul>
+</details>
+<details>
     <summary>
         📝  Tech Diary
     </summary>
     <ul>
         <li><a href=""></a></li>
     </ul>
-</details>
+</datails>
 <h2>🏃‍ Sprint 2 2022.07.11 - 2022.07.22</h2>
 <details>
     <summary>
@@ -41,13 +43,15 @@
     <ul>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.12">2022.07.12 (Tue) 회의</a></li>
     </ul>
+</details>
+<details>
     <summary>
         📝  Tech Diary
     </summary>
     <ul>
         <li><a href=""></a></li>
     </ul>
-</details>
+</datails>
 <h1> 📚 Ground Rule</h1>
 <ul>
     <li><a href="">Team Rule</a></li>
