@@ -34,7 +34,7 @@
     <ul>
         <li><a href=""></a></li>
     </ul>
-</datails>
+</details>
 <h2>🏃‍ Sprint 2 2022.07.11 - 2022.07.22</h2>
 <details>
     <summary>
@@ -51,7 +51,7 @@
     <ul>
         <li><a href=""></a></li>
     </ul>
-</datails>
+</details>
 <h1> 📚 Ground Rule</h1>
 <ul>
     <li><a href="">Team Rule</a></li>
