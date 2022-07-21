@@ -45,10 +45,11 @@
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.11">2022.07.11 (Mon) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.12">2022.07.12 (Tue) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.13">2022.07.13 (Wed) 회의</a></li>
-        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2202.07.14">2022.07.14 (Thur) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2202.07.14">2022.07.14 (Thu) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.15">2022.07.15 (Fri) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.18">2022.07.18 (Mon) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.20">2022.07.20 (Wed) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.20">2022.07.21 (Thu) 회의</a></li>
     </ul>
 </details>
 <details>
