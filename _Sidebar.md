@@ -60,6 +60,7 @@
     </summary>
     <ul>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/tech diary 2022.07.08">2022.07.08 (Fri) 구현일지</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/tech-diary-2022.07.13-~-14">2022.07.13 ~ 14 구현일지</a></li>
     </ul>
 </details>
 <h1> 📚 Ground Rule</h1>
