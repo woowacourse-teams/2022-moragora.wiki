@@ -36,7 +36,6 @@
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/tech diary 2022.07.05">2022.07.05 (Tue) 구현일지</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/tech diary 2022.07.06">2022.07.06 (Wed) 구현일지</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/tech diary 2022.07.07">2022.07.07 (Thu) 구현일지</a></li>
-
     </ul>
 </details>
 <h2>🏃‍ Sprint 2 2022.07.11 - 2022.07.22</h2>
@@ -60,7 +59,7 @@
         📝  Tech Diary
     </summary>
     <ul>
-        <li><a href=""></a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/tech diary 2022.07.08">2022.07.08 (Fri) 구현일지</a></li>
     </ul>
 </details>
 <h1> 📚 Ground Rule</h1>
