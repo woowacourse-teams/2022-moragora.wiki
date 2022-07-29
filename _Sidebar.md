@@ -72,6 +72,7 @@
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.25">2022.07.25 (Mon) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.26">2022.07.26 (Tue) 회의</a></li>
         <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.27">2022.07.27 (Wed) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.07.28">2022.07.28 (Thu) 회의</a></li>
     </ul>
 </details>
 <details>
