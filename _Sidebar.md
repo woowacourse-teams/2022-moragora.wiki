@@ -83,6 +83,23 @@
     <ul>
     </ul>
 </details>
+<h2>🏃‍ Sprint 4 2022.08.08 - 2022.08.19</h2>
+<details>
+    <summary>
+        👨‍👨‍👧‍👦 Meeting
+    </summary>
+    <ul>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.08.08">2022.08.08 (Mon) 회의</a></li>
+        <li><a href="https://github.com/woowacourse-teams/2022-moragora/wiki/2022.08.08-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4-%EA%B8%B0%ED%9A%8D">2022.08.08 (Mon) 스프린트 기획</a></li>
+    </ul>
+</details>
+<details>
+    <summary>
+        📝  Tech Diary
+    </summary>
+    <ul>
+    </ul>
+</details>
 
 <h1> 📚 Ground Rule</h1>
 <ul>
